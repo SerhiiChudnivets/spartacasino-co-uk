@@ -2,4 +2,4 @@ User-agent: *
 Disallow: /trackback/
 Disallow: /play/*
 
-Sitemap: https://kikicasino.org.uk/sitemap.xml
+Sitemap: https://spartacasino.co.uk/sitemap.xml
