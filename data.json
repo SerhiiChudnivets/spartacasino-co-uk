@@ -31,7 +31,7 @@
       "lang": "en-GB",
       "faqTitle": "FAQ",
       "popupText": "£6,750 + 110 FS",
-      "popupLogo": "/uploads/sparta-casino-logo.webp",
+      "popupLogo": "/uploads/sparta-casino-logo1.webp",
       "sections": null,
       "slots": [
         {
@@ -98,7 +98,7 @@
       "globalSlotSet": null,
       "globalReviewSet": null,
       "popup_text": "£6,750 + 110 FS",
-      "popup_logo": "/uploads/sparta-casino-logo.webp",
+      "popup_logo": "/uploads/sparta-casino-logo1.webp",
       "hero_title": "Sparta Casino UK: Slots, Live Casino and a Big Welcome Bonus",
       "hero_subtitle": "FIGHT FOR GLORY, PLAY FOR GOLD",
       "hero_image": "/uploads/sparta-casino-baner1.webp",
@@ -194,10 +194,10 @@
   "color_main_btn_text": "#ffffff",
   "cta_background": "#e31b2a",
   "logo": {
-    "url": "/uploads/sparta-casino-logo.webp"
+    "url": "/uploads/sparta-casino-logo1.webp"
   },
   "popup_logo": {
-    "url": "/uploads/sparta-casino-logo.webp"
+    "url": "/uploads/sparta-casino-logo1.webp"
   },
   "main_background_img": {
     "url": "/uploads/sparta-casino-baner1.webp"
@@ -356,8 +356,8 @@
     }
   ],
   "url": "spartacasino.co.uk",
-  "_generated_at": "2026-12-15T11:49:08.202Z",
+  "_generated_at": "2026-12-15T11:55:17.525Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-15T11:49:08.987Z",
-  "_deploy_trigger": "ngekm1"
+  "_last_deploy": "2026-12-15T11:55:18.479Z",
+  "_deploy_trigger": "wom0pr"
 }
